@@ -26,7 +26,7 @@ cmake --build ext-building/tsl-robin-map/build
 cmake --install ext-building/tsl-robin-map/build 
 
 # nanobind
-# -> use directly via config.cmake in repo
+# no install -> use directly via config.cmake in ext/nanobind/cmake/nanobind-config.cmake
 ```
 
 ```shell
@@ -35,3 +35,5 @@ cmake --preset debug
 cmake --build build
 ctest --test-dir build
 ```
+
+science.datalab.tuwien.ac.at -> custom image -> registry.datalab.tuwien.ac.at/iue360/archlinux:jupyterlab
