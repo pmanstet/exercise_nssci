@@ -1,0 +1,7 @@
+[submodule "ext/tsl-robin-map"]
+	path = ext/tsl-robin-map
+	url = https://github.com/Tessil/robin-map.git
+[submodule "ext/nanobind"]
+	path = ext/nanobind
+	url = https://github.com/wjakob/nanobind
+

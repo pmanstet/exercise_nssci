@@ -1,0 +1,18 @@
+Checks: |
+  modernize-*
+  performance-*
+  readability-*
+  -readability-magic-numbers
+  -modernize-use-trailing-return-type
+  -readability-identifier-length
+  -readability-function-cognitive-complexity
+
+WarningsAsErrors: ''
+
+HeaderFilterRegex: '^src/.*'
+
+SystemHeaders: false
+
+CheckOptions:
+  - key: readability-identifier-naming.VariableCase
+    value: lower_case

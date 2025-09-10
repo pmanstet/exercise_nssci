@@ -1,0 +1,17 @@
+{
+    "version": 6,
+    "include": [
+        "CMakePresets.json"
+    ],
+    "configurePresets": [
+        {
+            "name": "release-clang",
+            "inherits": "release",
+            "hidden": false,
+            "cacheVariables": {
+                "CMAKE_CXX_COMPILER": "clang++",
+                "CMAKE_C_COMPILER": "clang"                
+            }
+        }
+    ]
+}
