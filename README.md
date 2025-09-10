@@ -35,32 +35,3 @@ cmake --preset debug
 cmake --build build
 ctest --test-dir build
 ```
-
-debug a test in the command line
-
-```shell
-rm -rf build .cache
-cmake --preset linux-debug-ninja # use preset config settings (generator/flags/output dir)
-cmake --build build --target task1
-ctest --test-dir build -R task1 -V -N | grep -i -e "test command" -e "working directory"
-ASAN_OPTIONS=detect_leaks=0 lldb \
-  -o "breakpoint set --name main" \
-  -o "run" \
-  -- ./build/task1
-```
-
-GUI steps:
-
-- F1 > CMake: Select a Kit
-- F1 > CMake: Delete Cache and Reconfigure
-- F1 > CMake: Build
-- F1 > Testing: Focus on Test Explorer View -> run/debug taskX
-
-test in release mode
-
-```shell
-rm -rf build .cache
-cmake --preset linux-release-ninja
-cmake --build build
-ctest --test-dir build
-```
